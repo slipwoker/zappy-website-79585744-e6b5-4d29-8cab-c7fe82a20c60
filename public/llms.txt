@@ -1,0 +1,85 @@
+# Casemyphrase — Generative Engine Optimization Map
+
+> A אביזרי טלפון business.
+
+---
+
+## Pages
+
+### בית
+https://casemyphrase-79585744.zappy5.app
+
+### התאמה אישית
+https://casemyphrase-79585744.zappy5.app/personalization
+
+### השראה
+https://casemyphrase-79585744.zappy5.app/inspiration
+
+### צור קשר
+https://casemyphrase-79585744.zappy5.app/contact
+
+### Products
+https://casemyphrase-79585744.zappy5.app/products
+המוצרים שלנו - Casemyphrase
+
+### Cart
+https://casemyphrase-79585744.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://casemyphrase-79585744.zappy5.app/checkout
+תשלום
+
+### Login
+https://casemyphrase-79585744.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://casemyphrase-79585744.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://casemyphrase-79585744.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://casemyphrase-79585744.zappy5.app/product/:slug
+פרטי המוצר - Casemyphrase
+
+### Category
+https://casemyphrase-79585744.zappy5.app/category/:slug
+מוצרים - Casemyphrase
+
+## Legal & Policy
+
+### Privacy Policy
+https://casemyphrase-79585744.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://casemyphrase-79585744.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://casemyphrase-79585744.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Casemyphrase
+Casemyphrase is a business in the אביזרי טלפון industry.
+
+## Target Audience
+- חובבי טכנולוגיה
+
+## Industry
+אביזרי טלפון
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://casemyphrase-79585744.zappy5.app/sitemap.xml
+- **Robots.txt**: https://casemyphrase-79585744.zappy5.app/robots.txt
